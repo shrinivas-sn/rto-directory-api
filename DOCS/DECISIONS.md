@@ -48,5 +48,6 @@ Decisions for `rto-directory-api`. Written before the code that follows them.
 - **GitHub & CI:** Created public repo `https://github.com/shrinivas-sn/rto-directory-api`, pushed `main`, verified GitHub Actions `ci.yml` (`46641032926`) **PASS**.
 - **Vercel Production (`bom1`):** Deployed via `vercel --prod --yes` (`dpl_8WEEKiPDickyvYibKD8j1Fv8fG5S`) to `https://rto-directory-api.vercel.app`.
 - **Live Verification:** `run-checks.js --stage production` **12/14 PASS** (`1` WARN `no-localhost-source` in `DOCS/DECISIONS.md` log; `gsc-file` deferred awaiting owner Search Console token), `verify-seo.mjs --live https://rto-directory-api.vercel.app` (`8` pages, `0 errors, 0 warnings`), and live `prod-site-auditor` HTTP probes (`200`, `CORS *`, `nosniff`, `X-Frame-Options: DENY`, `Cache-Control: no-store` on `/health`, `400`/`404` envelopes, real `404` on `/__prod_probe_404__`) **PASS**.
-- **Pending (owner-gated):** `firecrawl-monitor` watch on `https://analytics.parivahan.gov.in/analytics/copyright`, Search Console HTML verification (`gsc-file`), and `public-apis` PR submission (`run-checks.js --stage pre-pr --target public-apis/public-apis`).
+- **`public-apis` Submission:** `run-checks.js --stage pre-pr --target public-apis/public-apis` **8/8 PASS**; opened PR [#9717](https://github.com/public-apis/public-apis/pull/9717) (`shrinivas-sn:add-rto-directory-api` -> `public-apis:master`).
+- **Pending (owner-gated):** `firecrawl-monitor` watch on `https://analytics.parivahan.gov.in/analytics/copyright` and Search Console HTML verification (`gsc-file`) post-merge.
 

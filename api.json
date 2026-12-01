@@ -57,7 +57,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
-        "pr": null,
+        "pr": 9717,
         "row": {
           "title": "India RTO Directory",
           "url": "https://rto-directory-api.vercel.app/docs",
