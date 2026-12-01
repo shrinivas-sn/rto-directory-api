@@ -4,7 +4,7 @@
   "name": "India RTO Directory & Vehicle Registration API",
   "one_liner": "Free, keyless REST API for India's Regional Transport Office (RTO) directory and vehicle registration plate parser (MoRTH Parivahan Analytics)",
   "category": "Transportation",
-  "repo": null,
+  "repo": "https://github.com/shrinivas-sn/rto-directory-api",
   "source": {
     "name": "Ministry of Road Transport and Highways (MoRTH) / NIC Parivahan Analytics",
     "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahan",
@@ -22,12 +22,31 @@
     "storage": "committed-json"
   },
   "deploy": {
-    "portal_url": null,
-    "api_base_url": null,
+    "portal_url": "https://rto-directory-api.vercel.app",
+    "api_base_url": "https://rto-directory-api.vercel.app",
     "health_path": "/health",
     "warmup_path": "/v1/rto/meta"
   },
-  "routes": [],
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/v1/rto/states", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/states/MH?plate_only=true", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/states/OD", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/lookup/MH-12", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/lookup/OD-02", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/lookup/TS-09", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/search?q=pune", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/parse?number=MH12DE1432", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/parse?number=DL1CAA1234", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/parse?number=22BH1234AA", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/sources", "base": "api", "kind": "api" },
+    { "path": "/v1/rto/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
   "submission": {
     "terms": [
       "india rto codes api",
