@@ -1,0 +1,40 @@
+{
+  "manifest_version": 1,
+  "slug": "rto-directory",
+  "name": "India RTO Directory & Vehicle Registration API",
+  "one_liner": "Free, keyless REST API for India's Regional Transport Office (RTO) directory and vehicle registration plate parser (MoRTH Parivahan Analytics)",
+  "category": "Transportation",
+  "repo": null,
+  "source": {
+    "name": "Ministry of Road Transport and Highways (MoRTH) / NIC Parivahan Analytics",
+    "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahan",
+    "license": "MoRTH / Parivahan Analytics Copyright Policy (https://analytics.parivahan.gov.in/analytics/copyright — free reproduction without prior permission with prominent source attribution)"
+  },
+  "not_provided": [
+    "RTO physical street addresses, telephone numbers, and email contacts (not exposed in the open Parivahan Analytics json_rtos feed)",
+    "Live vehicle RC owner names, chassis/engine numbers, insurance status, or e-Challan records (protected personal data under DPDP Act 2023)",
+    "Scheduled automatic refresh cron (RTO office additions are gazetted infrequently without a fixed SLA; refreshed via npm run ingest)"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": null,
+    "api_base_url": null,
+    "health_path": "/health",
+    "warmup_path": "/v1/rto/meta"
+  },
+  "routes": [],
+  "submission": {
+    "terms": [
+      "india rto codes api",
+      "indian vehicle registration parser",
+      "parivahan rto directory",
+      "regional transport office india"
+    ],
+    "targets": []
+  }
+}
