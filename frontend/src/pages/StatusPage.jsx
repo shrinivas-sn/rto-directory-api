@@ -3,6 +3,13 @@ import snapshot from '../generated/snapshot.json';
 import StatusBadge from '../components/StatusBadge.jsx';
 import { PARIVAHAN_COPYRIGHT_URL, PARIVAHAN_DASHBOARD_URL } from '../content/site.js';
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function formatDisplayDate(value) {
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return String(value || '');
+  return `${String(d.getUTCDate()).padStart(2, '0')} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+}
+
 export default function StatusPage() {
   const [healthState, setHealthState] = useState({ online: true, checkedAt: null });
 
@@ -23,7 +30,7 @@ export default function StatusPage() {
           <StatusBadge online={healthState.online} />
         </div>
         <p style={{ color: 'var(--ink-muted)', marginTop: '10px', marginBottom: 0 }}>
-          Snapshot ingested at <span className="mono">{meta.fetched_at}</span>.
+          {`Last updated: ${formatDisplayDate(meta.fetched_at)}`} · Snapshot ingested at <span className="mono">{meta.fetched_at}</span>.
           {healthState.checkedAt ? ` Live /health probed at ${healthState.checkedAt}.` : ''}
         </p>
       </section>

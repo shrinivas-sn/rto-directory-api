@@ -6,6 +6,13 @@ import NotFoundPage from './NotFoundPage.jsx';
 import { DEFAULT_SITE_URL } from '../content/site.js';
 import { useOrigin } from '../lib/site.jsx';
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function formatDisplayDate(value) {
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return String(value || '');
+  return `${String(d.getUTCDate()).padStart(2, '0')} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+}
+
 export default function GuidesPage() {
   const { id } = useParams();
   const origin = useOrigin();
@@ -45,6 +52,7 @@ export default function GuidesPage() {
           </span>
         </div>
         <h1>{activeGuide.title}</h1>
+          <p style={{ fontSize: '0.88rem', opacity: 0.78, margin: '4px 0 8px' }}>{`Last updated: ${formatDisplayDate(activeGuide.date)}`}</p>
         <p style={{ fontSize: '1.02rem', color: 'var(--ink-muted)' }}>{activeGuide.summary}</p>
 
         {activeGuide.sections.map((section) => (
