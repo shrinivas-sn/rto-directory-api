@@ -33,3 +33,9 @@ npm test
 npm run verify
 npm start
 ```
+
+## Licence
+
+Code: MIT (see LICENSE). Data: MoRTH / Parivahan Analytics Copyright Policy (https://analytics.parivahan.gov.in/analytics/copyright — free reproduction without prior permission with prominent source attribution)
+
+Attribution: Ministry of Road Transport and Highways (MoRTH) / National Informatics Centre (NIC), Parivahan Analytics Portal
