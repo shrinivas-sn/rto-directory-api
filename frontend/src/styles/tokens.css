@@ -1,0 +1,24 @@
+:root {
+  --bg: #F6F7F4;
+  --surface: #FFFFFF;
+  --surface-alt: #EAECEF;
+  --ink: #14181F;
+  --ink-muted: #4A5568;
+  --border: #D2D8E0;
+  --accent: #134287;
+  --accent-hover: #0E3268;
+  --accent-soft: #E9EFF8;
+  --ochre: #A8580A;
+  --ochre-soft: #FDF3E7;
+  --signal: #146C43;
+  --signal-soft: #E8F5EE;
+  --danger: #9B1C1C;
+  --danger-soft: #FDECEC;
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius: 6px;
+  --max-w: 1120px;
+}
