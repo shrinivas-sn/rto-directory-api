@@ -28,3 +28,10 @@ Decisions for `rto-directory-api`. Written before the code that follows them.
 - **Manifest (`api.json`):** `deploy.*` is `null`, `repo` is `null`, `routes` is `[]`, and `submission.targets` is `[]` pre-deploy.
 - **Build Workflow Choice (Stage 4b/4c):** Executing directly via TDD (`superpowers:test-driven-development`) inside `E:\OSC\api-projects\projects\rto-directory-api\`.
 
+## 2026-12-01 — Quality Gates & Verification Audit (Stage 4d & 4e)
+
+- `no-ai-slop attempt 1: STARTED`
+- `no-ai-slop-writing attempt 1: STARTED`
+- `security-review attempt 1: STARTED`
+- `prod-bug-auditor attempt 1: STARTED`
+
