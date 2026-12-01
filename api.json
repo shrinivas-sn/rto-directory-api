@@ -54,6 +54,20 @@
       "parivahan rto directory",
       "regional transport office india"
     ],
-    "targets": []
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India RTO Directory",
+          "url": "https://rto-directory-api.vercel.app/docs",
+          "description": "Indian Regional Transport Office (RTO) codes directory and vehicle plate parser",
+          "category": "Transportation",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
   }
 }
