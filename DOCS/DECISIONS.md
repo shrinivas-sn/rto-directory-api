@@ -43,3 +43,10 @@ Decisions for `rto-directory-api`. Written before the code that follows them.
   - Headless Chrome Playwright (`1280x800` desktop & `390x844` mobile): `9/9` routes `0px` horizontal overflow, `0` console/page/5xx errors, interactive flows verified on `/` (`DL1CAA1234` -> `DL-01 MALL ROAD`, `#state-filter` `MH` -> `AKLUJ` & `MH-12`), `/playground` (`Parse 22BH1234AA` -> `HTTP 200 bharat_series`), and `/status` (`Operational`, `1,676`).
 - **Pending (Stage 5+ — stopped at `prod-audit-passed` per `api-idea-scout` §5):** Live Vercel deployment, GitHub repo creation/push, post-deploy `run-checks.js --stage production` + `prod-site-auditor`, `firecrawl-monitor`, and `public-apis` PR submission (awaiting owner go-ahead).
 
+## 2026-12-01 — Live Deployment & Verification (Stage 5)
+
+- **GitHub & CI:** Created public repo `https://github.com/shrinivas-sn/rto-directory-api`, pushed `main`, verified GitHub Actions `ci.yml` (`46641032926`) **PASS**.
+- **Vercel Production (`bom1`):** Deployed via `vercel --prod --yes` (`dpl_8WEEKiPDickyvYibKD8j1Fv8fG5S`) to `https://rto-directory-api.vercel.app`.
+- **Live Verification:** `run-checks.js --stage production` **12/14 PASS** (`1` WARN `no-localhost-source` in `DOCS/DECISIONS.md` log; `gsc-file` deferred awaiting owner Search Console token), `verify-seo.mjs --live https://rto-directory-api.vercel.app` (`8` pages, `0 errors, 0 warnings`), and live `prod-site-auditor` HTTP probes (`200`, `CORS *`, `nosniff`, `X-Frame-Options: DENY`, `Cache-Control: no-store` on `/health`, `400`/`404` envelopes, real `404` on `/__prod_probe_404__`) **PASS**.
+- **Pending (owner-gated):** `firecrawl-monitor` watch on `https://analytics.parivahan.gov.in/analytics/copyright`, Search Console HTML verification (`gsc-file`), and `public-apis` PR submission (`run-checks.js --stage pre-pr --target public-apis/public-apis`).
+
