@@ -30,8 +30,16 @@ Decisions for `rto-directory-api`. Written before the code that follows them.
 
 ## 2026-12-01 — Quality Gates & Verification Audit (Stage 4d & 4e)
 
-- `no-ai-slop attempt 1: STARTED`
-- `no-ai-slop-writing attempt 1: STARTED`
-- `security-review attempt 1: STARTED`
-- `prod-bug-auditor attempt 1: STARTED`
+- **`no-ai-slop` attempt 1: PASS** (fixed `15px` mobile `/` horizontal overflow in `frontend/src/styles/global.css` by adding `min-width: 0; max-width: 100%` on grid children/cards/inputs and full-width mobile filter controls; HSRP & Gazette Transport Ledger palette `#F6F7F4` / `#134287` / `#A8580A` / `#146C43`, `Space Grotesk` + `Plus Jakarta Sans` + `JetBrains Mono`, zero eyebrow labels, zero centered hero stack, zero emoji icons, immutable domain records).
+- **`no-ai-slop-writing` attempt 1: PASS** (audited `README.md`, `frontend/src/content/guidesData.js`, `DocsPage.jsx`, `pageMeta.js`; zero banned phrases, active voice, concrete counts `1,676` offices / `1,225` standard plate RTOs / `36` States/UTs; trimmed 3 guide `seoTitle` strings to `<= 60` chars so `verify:seo` passed with `0 errors, 0 warnings`).
+- **`security-review` attempt 1: PASS** (`app.disable('x-powered-by')`, `X-Content-Type-Options: nosniff`, `cors({ origin: '*' })`, `express-rate-limit` `100 req / 15 min / IP`, `Cache-Control: no-store` on `/health`/429/500, `/guides/:id` regex `^[a-z0-9-]+$`, `PlaygroundPage` `sanitizeRelativePath` blocking external URLs/protocol-relative paths, zero secrets committed).
+- **`prod-bug-auditor` attempt 1: PASS** (verified `MH-99` real record vs `MH-89` 404 test, bounded pagination `1..500`/`1..100`, strict query validation `400`/`404` envelopes, and 8-dimension scorecard: Security Pass, Error Handling & Resilience Pass, Observability Pass, Test Coverage & CI Pass, Scalability/Performance Pass, Deployment Hygiene Pass, Data Integrity Pass, Docs/Operability Pass).
+- **Verification & Offline Pipeline Probes:**
+  - `npm run verify`: PASS (`18/18` ingest+backend tests across 3 suites, `3/3` frontend snapshot+SSR tests, `1/1` dist build test, `verify:seo` `8 pages from the sitemap, 0 errors, 0 warnings`).
+  - `manifest.js validate`: `valid: E:\OSC\api-projects\projects\rto-directory-api\api.json`.
+  - Offline probes: `portal-routing-config` PASS, `guide-claims` PASS, `no-localhost-source` PASS (`27` files).
+- **Live Local Runtime & Chrome Playwright (`§4e`):**
+  - Protocol checks: `GET /` (`200` JSON `offices: 1676` & HTML `text/html`, `CORS *`, `nosniff`, no `X-Powered-By`), `GET /health` (`200`, `Cache-Control: no-store`), `12/12` `/v1/rto/*` routes (`200` JSON, `CORS *`), `400 MISSING_PARAM` (`/v1/rto/search`), `404 UNKNOWN_STATE` (`/v1/rto/states/ZZ`), `404` JSON (`/v1/missing`), `404` HTML (`/__missing_page__`).
+  - Headless Chrome Playwright (`1280x800` desktop & `390x844` mobile): `9/9` routes `0px` horizontal overflow, `0` console/page/5xx errors, interactive flows verified on `/` (`DL1CAA1234` -> `DL-01 MALL ROAD`, `#state-filter` `MH` -> `AKLUJ` & `MH-12`), `/playground` (`Parse 22BH1234AA` -> `HTTP 200 bharat_series`), and `/status` (`Operational`, `1,676`).
+- **Pending (Stage 5+ — stopped at `prod-audit-passed` per `api-idea-scout` §5):** Live Vercel deployment, GitHub repo creation/push, post-deploy `run-checks.js --stage production` + `prod-site-auditor`, `firecrawl-monitor`, and `public-apis` PR submission (awaiting owner go-ahead).
 
