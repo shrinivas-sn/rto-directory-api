@@ -146,6 +146,17 @@ describe('backend/src/app /v1 API', () => {
     assert.equal(unknownRto.json.error.code, 'RTO_NOT_FOUND');
   });
 
+  it('parses AP39 statewide series', async () => {
+    const res = await request(server, '/v1/rto/parse?number=AP39XY1111');
+    assert.equal(res.status, 200);
+    assert.equal(res.json.success, true);
+    assert.equal(res.json.data.parsed.lookup_code, 'AP-39');
+    assert.equal(res.json.data.state.code, 'AP');
+    assert.equal(res.json.data.office_category, 'statewide_series');
+    assert.equal(res.json.data.rto, null);
+    assert.equal(res.json.data.office, null);
+  });
+
   it('returns sources, meta, and JSON 404 on unknown /v1 routes', async () => {
     const sources = await request(server, '/v1/rto/sources');
     assert.equal(sources.status, 200);

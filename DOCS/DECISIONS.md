@@ -51,3 +51,10 @@ Decisions for `rto-directory-api`. Written before the code that follows them.
 - **`public-apis` Submission:** `run-checks.js --stage pre-pr --target public-apis/public-apis` **8/8 PASS**; opened PR [#9717](https://github.com/public-apis/public-apis/pull/9717) (`shrinivas-sn:add-rto-directory-api` -> `public-apis:master`).
 - **Pending (owner-gated):** `firecrawl-monitor` watch on `https://analytics.parivahan.gov.in/analytics/copyright` and Search Console HTML verification (`gsc-file`) post-merge.
 
+## 2026-12-01 — Statewide Registration Series (`AP-39`)
+
+- **Andhra Pradesh (`AP-39`):** Official source fetched from AP Transport Department homepage (`https://www.aptransport.org/images/pdf/go-ms-no-54-transport-roads-and-buldings-dt-31-10-2018.pdf`, Government of Andhra Pradesh, Transport, Roads and Buildings (Tr.I) Department, G.O.Ms.No.54 dated `31-10-2018`).
+  - Quote: `"Amendment to Andhra Pradesh Motor Vehicles Rules, 1989 by substituting the First Schedule under Rule 80 of Andhra Pradesh Motor Vehicles Rules, 1989- Preliminary Notification – Issued."` and First Schedule table: `"All Registering Authorities | 39 and subsequent numbers"`.
+  - Recorded in committed `data/rto/statewide-series.json`; `/v1/rto/parse` returns `200` with `office_category: "statewide_series"` and `rto: null` (plus `office: null`) when `AP-39` is parsed.
+- **Telangana (`TG` / `TS`):** Checked `https://www.transport.telangana.gov.in/html/registration-districtcodes.html` and `https://analytics.parivahan.gov.in/analytics/json_rtos?stateCode=TG` on 2026-12-01. Telangana assigns district-specific codes (`TS01`–`TS38` / `TG1`–`TG38`) rather than a single statewide series; `TS` → `TG` aliases already resolve to individual offices.
+

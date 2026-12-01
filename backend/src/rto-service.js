@@ -49,6 +49,13 @@ export class RtoService {
     this.states = JSON.parse(fs.readFileSync(path.join(dataDir, 'states.json'), 'utf8'));
     this.offices = JSON.parse(fs.readFileSync(path.join(dataDir, 'offices.json'), 'utf8'));
     this.meta = JSON.parse(fs.readFileSync(path.join(dataDir, 'meta.json'), 'utf8'));
+    const statewidePath = path.join(dataDir, 'statewide-series.json');
+    this.statewideSeries = fs.existsSync(statewidePath)
+      ? JSON.parse(fs.readFileSync(statewidePath, 'utf8'))
+      : [];
+    this.statewideSeriesByCode = new Map(
+      this.statewideSeries.map((entry) => [entry.series_code.toUpperCase(), entry]),
+    );
 
     this.stateByKey = new Map();
     for (const s of this.states) {
@@ -263,6 +270,22 @@ export class RtoService {
     const state = this.stateByKey.get(parsed.state_prefix);
     const office = this.officeByCode.get(parsed.lookup_code.toUpperCase()) || null;
     if (!state || !office) {
+      const statewide = state ? this.statewideSeriesByCode.get(parsed.lookup_code.toUpperCase()) : null;
+      if (statewide) {
+        return {
+          parsed,
+          state: {
+            code: state.code,
+            vahan_code: state.vahan_code,
+            name: state.name,
+          },
+          office: null,
+          rto: null,
+          office_category: 'statewide_series',
+          statewide_series: statewide,
+          note: `Series '${statewide.series_code}' is a statewide registration series for ${state.name} and is not tied to a single RTO office in the Parivahan office feed.`,
+        };
+      }
       throw new ApiError(
         404,
         'RTO_NOT_FOUND',
