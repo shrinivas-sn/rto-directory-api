@@ -1,0 +1,36 @@
+{
+  "dataset": "india-rto-directory",
+  "fetched_at": "2026-12-01T11:35:21.105Z",
+  "snapshot_year": 2026,
+  "sha256": "6a9af0472e37165c808afc8a2f75335016a5a42947dc00548ef0b5f0f6c65df6",
+  "attribution": "Ministry of Road Transport and Highways (MoRTH) / National Informatics Centre (NIC), Parivahan Analytics Portal",
+  "license": {
+    "short": "MoRTH Parivahan Analytics Open Copyright Policy",
+    "url": "https://analytics.parivahan.gov.in/analytics/copyright",
+    "terms": "Material featured on analytics.parivahan.gov.in may be reproduced free of charge in any format or media without requiring specific permission, provided it is reproduced accurately, not used in a derogatory or misleading context, and prominently attributed."
+  },
+  "source": {
+    "name": "MoRTH / NIC Parivahan Analytics",
+    "dashboard_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahan",
+    "endpoint_url": "https://analytics.parivahan.gov.in/analytics/json_rtos?stateCode=<STATE>",
+    "copyright_url": "https://analytics.parivahan.gov.in/analytics/copyright"
+  },
+  "scope": "All 36 States & Union Territories active in Vahan 4 / Parivahan Analytics (RTOs, ARTOs, DTOs, Unit Offices, STAs, Checkposts, and Authorized Fitness Testing Centers)",
+  "not_provided": [
+    "RTO physical street addresses, phone numbers, and email contacts (not exposed in the open Parivahan Analytics json_rtos feed)",
+    "Live vehicle RC owner names, chassis/engine numbers, insurance status, or e-Challan records (protected personal data under DPDP Act 2023)",
+    "Scheduled automatic refresh cron (RTO office additions are gazetted infrequently without a fixed SLA; refreshed via npm run ingest)"
+  ],
+  "counts": {
+    "states": 36,
+    "offices": 1676,
+    "standard_plate_offices": 1225,
+    "categories": {
+      "registration_office": 1353,
+      "unit_office": 117,
+      "state_transport_authority": 29,
+      "fitness_testing_center": 176,
+      "checkpost": 1
+    }
+  }
+}

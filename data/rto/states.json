@@ -1,0 +1,406 @@
+[
+  {
+    "code": "AN",
+    "vahan_code": "AN",
+    "name": "Andaman & Nicobar Islands",
+    "source_name": "Andaman & Nicobar Island",
+    "legacy_prefixes": [],
+    "total_offices": 14,
+    "standard_plate_offices": 1,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "AP",
+    "vahan_code": "AP",
+    "name": "Andhra Pradesh",
+    "source_name": "Andhra Pradesh",
+    "legacy_prefixes": [],
+    "total_offices": 83,
+    "standard_plate_offices": 14,
+    "unit_offices": 44,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "AR",
+    "vahan_code": "AR",
+    "name": "Arunachal Pradesh",
+    "source_name": "Arunachal Pradesh",
+    "legacy_prefixes": [],
+    "total_offices": 29,
+    "standard_plate_offices": 28,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "AS",
+    "vahan_code": "AS",
+    "name": "Assam",
+    "source_name": "Assam",
+    "legacy_prefixes": [],
+    "total_offices": 36,
+    "standard_plate_offices": 32,
+    "unit_offices": 0,
+    "fitness_testing_centers": 3
+  },
+  {
+    "code": "BR",
+    "vahan_code": "BR",
+    "name": "Bihar",
+    "source_name": "Bihar",
+    "legacy_prefixes": [],
+    "total_offices": 49,
+    "standard_plate_offices": 38,
+    "unit_offices": 0,
+    "fitness_testing_centers": 1
+  },
+  {
+    "code": "CG",
+    "vahan_code": "CG",
+    "name": "Chhattisgarh",
+    "source_name": "Chhattisgarh",
+    "legacy_prefixes": [],
+    "total_offices": 31,
+    "standard_plate_offices": 28,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "CH",
+    "vahan_code": "CH",
+    "name": "Chandigarh",
+    "source_name": "Chandigarh",
+    "legacy_prefixes": [],
+    "total_offices": 1,
+    "standard_plate_offices": 0,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "DD",
+    "vahan_code": "DD",
+    "name": "Dadra & Nagar Haveli and Daman & Diu",
+    "source_name": "UT of DNH and DD",
+    "legacy_prefixes": [
+      "DN"
+    ],
+    "total_offices": 3,
+    "standard_plate_offices": 3,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "DL",
+    "vahan_code": "DL",
+    "name": "Delhi",
+    "source_name": "Delhi",
+    "legacy_prefixes": [],
+    "total_offices": 23,
+    "standard_plate_offices": 16,
+    "unit_offices": 0,
+    "fitness_testing_centers": 7
+  },
+  {
+    "code": "GA",
+    "vahan_code": "GA",
+    "name": "Goa",
+    "source_name": "Goa",
+    "legacy_prefixes": [],
+    "total_offices": 13,
+    "standard_plate_offices": 10,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "GJ",
+    "vahan_code": "GJ",
+    "name": "Gujarat",
+    "source_name": "Gujarat",
+    "legacy_prefixes": [],
+    "total_offices": 37,
+    "standard_plate_offices": 37,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "HP",
+    "vahan_code": "HP",
+    "name": "Himachal Pradesh",
+    "source_name": "Himachal Pradesh",
+    "legacy_prefixes": [],
+    "total_offices": 129,
+    "standard_plate_offices": 87,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "HR",
+    "vahan_code": "HR",
+    "name": "Haryana",
+    "source_name": "Haryana",
+    "legacy_prefixes": [],
+    "total_offices": 178,
+    "standard_plate_offices": 98,
+    "unit_offices": 0,
+    "fitness_testing_centers": 80
+  },
+  {
+    "code": "JH",
+    "vahan_code": "JH",
+    "name": "Jharkhand",
+    "source_name": "Jharkhand",
+    "legacy_prefixes": [],
+    "total_offices": 31,
+    "standard_plate_offices": 24,
+    "unit_offices": 0,
+    "fitness_testing_centers": 6
+  },
+  {
+    "code": "JK",
+    "vahan_code": "JK",
+    "name": "Jammu & Kashmir",
+    "source_name": "Jammu & Kashmir",
+    "legacy_prefixes": [],
+    "total_offices": 21,
+    "standard_plate_offices": 20,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "KA",
+    "vahan_code": "KA",
+    "name": "Karnataka",
+    "source_name": "Karnataka",
+    "legacy_prefixes": [],
+    "total_offices": 72,
+    "standard_plate_offices": 71,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "KL",
+    "vahan_code": "KL",
+    "name": "Kerala",
+    "source_name": "Kerala",
+    "legacy_prefixes": [],
+    "total_offices": 87,
+    "standard_plate_offices": 86,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "LA",
+    "vahan_code": "LA",
+    "name": "Ladakh",
+    "source_name": "Ladakh",
+    "legacy_prefixes": [],
+    "total_offices": 3,
+    "standard_plate_offices": 2,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "LD",
+    "vahan_code": "LD",
+    "name": "Lakshadweep",
+    "source_name": "Lakshadweep",
+    "legacy_prefixes": [],
+    "total_offices": 9,
+    "standard_plate_offices": 9,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "MH",
+    "vahan_code": "MH",
+    "name": "Maharashtra",
+    "source_name": "Maharashtra",
+    "legacy_prefixes": [],
+    "total_offices": 61,
+    "standard_plate_offices": 59,
+    "unit_offices": 0,
+    "fitness_testing_centers": 2
+  },
+  {
+    "code": "ML",
+    "vahan_code": "ML",
+    "name": "Meghalaya",
+    "source_name": "Meghalaya",
+    "legacy_prefixes": [],
+    "total_offices": 14,
+    "standard_plate_offices": 13,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "MN",
+    "vahan_code": "MN",
+    "name": "Manipur",
+    "source_name": "Manipur",
+    "legacy_prefixes": [],
+    "total_offices": 13,
+    "standard_plate_offices": 12,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "MP",
+    "vahan_code": "MP",
+    "name": "Madhya Pradesh",
+    "source_name": "Madhya Pradesh",
+    "legacy_prefixes": [],
+    "total_offices": 53,
+    "standard_plate_offices": 52,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "MZ",
+    "vahan_code": "MZ",
+    "name": "Mizoram",
+    "source_name": "Mizoram",
+    "legacy_prefixes": [],
+    "total_offices": 10,
+    "standard_plate_offices": 9,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "NL",
+    "vahan_code": "NL",
+    "name": "Nagaland",
+    "source_name": "Nagaland",
+    "legacy_prefixes": [],
+    "total_offices": 9,
+    "standard_plate_offices": 9,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "OD",
+    "vahan_code": "OR",
+    "name": "Odisha",
+    "source_name": "Odisha",
+    "legacy_prefixes": [
+      "OR"
+    ],
+    "total_offices": 39,
+    "standard_plate_offices": 35,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "PB",
+    "vahan_code": "PB",
+    "name": "Punjab",
+    "source_name": "Punjab",
+    "legacy_prefixes": [],
+    "total_offices": 96,
+    "standard_plate_offices": 95,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "PY",
+    "vahan_code": "PY",
+    "name": "Puducherry",
+    "source_name": "Puducherry",
+    "legacy_prefixes": [],
+    "total_offices": 8,
+    "standard_plate_offices": 7,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "RJ",
+    "vahan_code": "RJ",
+    "name": "Rajasthan",
+    "source_name": "Rajasthan",
+    "legacy_prefixes": [],
+    "total_offices": 143,
+    "standard_plate_offices": 58,
+    "unit_offices": 0,
+    "fitness_testing_centers": 76
+  },
+  {
+    "code": "SK",
+    "vahan_code": "SK",
+    "name": "Sikkim",
+    "source_name": "Sikkim",
+    "legacy_prefixes": [],
+    "total_offices": 9,
+    "standard_plate_offices": 8,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "TG",
+    "vahan_code": "TG",
+    "name": "Telangana",
+    "source_name": "Telangana",
+    "legacy_prefixes": [
+      "TS"
+    ],
+    "total_offices": 56,
+    "standard_plate_offices": 37,
+    "unit_offices": 17,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "TN",
+    "vahan_code": "TN",
+    "name": "Tamil Nadu",
+    "source_name": "Tamil Nadu",
+    "legacy_prefixes": [],
+    "total_offices": 148,
+    "standard_plate_offices": 67,
+    "unit_offices": 56,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "TR",
+    "vahan_code": "TR",
+    "name": "Tripura",
+    "source_name": "Tripura",
+    "legacy_prefixes": [],
+    "total_offices": 10,
+    "standard_plate_offices": 9,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "UK",
+    "vahan_code": "UK",
+    "name": "Uttarakhand",
+    "source_name": "Uttarakhand",
+    "legacy_prefixes": [
+      "UA"
+    ],
+    "total_offices": 21,
+    "standard_plate_offices": 20,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  },
+  {
+    "code": "UP",
+    "vahan_code": "UP",
+    "name": "Uttar Pradesh",
+    "source_name": "Uttar Pradesh",
+    "legacy_prefixes": [],
+    "total_offices": 78,
+    "standard_plate_offices": 75,
+    "unit_offices": 0,
+    "fitness_testing_centers": 1
+  },
+  {
+    "code": "WB",
+    "vahan_code": "WB",
+    "name": "West Bengal",
+    "source_name": "West Bengal",
+    "legacy_prefixes": [],
+    "total_offices": 59,
+    "standard_plate_offices": 56,
+    "unit_offices": 0,
+    "fitness_testing_centers": 0
+  }
+]
