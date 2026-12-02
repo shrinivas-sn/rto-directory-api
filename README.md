@@ -39,3 +39,9 @@ npm start
 Code: MIT (see LICENSE). Data: MoRTH / Parivahan Analytics Copyright Policy (https://analytics.parivahan.gov.in/analytics/copyright — free reproduction without prior permission with prominent source attribution)
 
 Attribution: Ministry of Road Transport and Highways (MoRTH) / National Informatics Centre (NIC), Parivahan Analytics Portal
+
+<!-- identity:start -->
+## Built by
+
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://rto-directory-api.vercel.app/about).
+<!-- identity:end -->

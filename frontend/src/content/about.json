@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India RTO Directory API exists: India's RTO codes and a number-plate parser as JSON, who built it, and how to report issues.",
+  "problem": "Vehicle apps often need to know which Regional Transport Office a registration number belongs to. The official office list lives in the Parivahan analytics dashboard, not in a simple developer API.",
+  "whyBuilt": "I built this API to serve the RTO directory for all States and UTs and to parse a registration plate into its state and office codes with one keyless request. It never serves owner or vehicle records.",
+  "audiences": [
+    "Developers of vehicle, insurance and fleet apps",
+    "Researchers studying transport data",
+    "Students and hobbyists"
+  ],
+  "howMade": "The office list is taken from MoRTH's Parivahan Analytics feed and refreshed when offices change. Personal vehicle data is out of scope.",
+  "updated": "2026-12-02"
+}
