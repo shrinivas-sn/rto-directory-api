@@ -24,6 +24,11 @@ export const PAGE_META = {
     description:
       'Live /health monitoring, MoRTH Parivahan Analytics source attribution, SHA-256 dataset digest, and coverage metrics across 36 States/UTs.',
   },
+  '/about': {
+    title: 'About India RTO Directory API — why it exists and who built it',
+    description:
+      'Why the India RTO Directory & Vehicle Registration API exists, who built it, how Parivahan office data is collected, and how to report issues.',
+  },
 };
 
 export const NOT_FOUND_META = {

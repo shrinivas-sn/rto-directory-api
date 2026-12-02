@@ -8,6 +8,7 @@ import DocsPage from './pages/DocsPage.jsx';
 import PlaygroundPage from './pages/PlaygroundPage.jsx';
 import GuidesPage from './pages/GuidesPage.jsx';
 import StatusPage from './pages/StatusPage.jsx';
+import AboutPage from './pages/AboutPage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
 
 export function AppContent() {
@@ -31,6 +32,7 @@ export function AppContent() {
             <Route path="/guides" element={<GuidesPage />} />
             <Route path="/guides/:id" element={<GuidesPage />} />
             <Route path="/status" element={<StatusPage />} />
+            <Route path="/about" element={<AboutPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </ErrorBoundary>
