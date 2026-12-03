@@ -481,9 +481,19 @@ tr:last-child td {
 }
 
 /* Unified Contact & About Article */
+.page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
 .about-article {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+.guide-header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
 }
 .guide-section { margin-top: 1.35rem; }
 .contact-topics {
