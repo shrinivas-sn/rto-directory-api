@@ -71,7 +71,7 @@ const plain = (html) =>
 
 test('SSR renders every primary route cleanly with exactly one h1 and real snapshot counts', () => {
   const checks = [
-    { route: '/', expected: 'India Regional Transport Office (RTO) Directory' },
+    { route: '/', expected: 'India RTO Code List and Number Plate API' },
     { route: '/docs', expected: 'API Documentation' },
     { route: '/playground', expected: 'Interactive API Playground' },
     { route: '/guides', expected: 'Four-Part Standard Format' },

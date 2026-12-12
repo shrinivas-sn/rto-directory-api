@@ -159,7 +159,7 @@ export default function HomePage() {
     <div>
       <section className="hero-grid">
         <div>
-          <h1>India Regional Transport Office (RTO) Directory &amp; Plate Parser API</h1>
+          <h1>India RTO Code List and Number Plate API</h1>
           <p className="hero-lead">
             Query all {counts.offices.toLocaleString('en-IN')} official MoRTH / Vahan offices across {counts.states} States
             and Union Territories, resolve legacy OD/OR and TS/TG codes, and parse Indian registration marks over keyless JSON.
