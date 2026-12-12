@@ -9,6 +9,11 @@ export const PAGE_META = {
     description:
       'Complete endpoint reference for /v1/rto/states, /v1/rto/lookup/:code, /v1/rto/search, /v1/rto/parse, error envelopes, and attribution.',
   },
+  '/rto-code-list': {
+    title: 'RTO Code List of India — State Wise (Free, Official)',
+    description:
+      'State-wise RTO code list for India from the Parivahan portal: every RTO office code and name. Check which RTO a vehicle number belongs to.',
+  },
   '/playground': {
     title: 'API Playground — India RTO Directory API',
     description:

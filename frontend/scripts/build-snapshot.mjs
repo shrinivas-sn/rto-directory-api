@@ -56,6 +56,46 @@ fs.writeFileSync(
   'utf8',
 );
 
+const stateCounts = new Map();
+for (const o of offices) {
+  stateCounts.set(o.state_code, (stateCounts.get(o.state_code) || 0) + 1);
+}
+
+const compactStates = states.map((s) => ({
+  ...s,
+  office_count: stateCounts.get(s.code) || 0,
+}));
+
+const initialOffices = offices.slice(0, 50).map((o) => ({
+  code: o.code,
+  plate_code: o.plate_code,
+  state_code: o.state_code,
+  state_name: o.state_name,
+  office_name: o.office_name,
+  office_category: o.office_category,
+  is_standard_plate_code: Boolean(o.is_standard_plate_code),
+}));
+
+fs.writeFileSync(
+  path.join(frontendDir, 'src', 'generated', 'rto-code-list.json'),
+  `${JSON.stringify(
+    {
+      meta: {
+        attribution: meta.attribution,
+        license: meta.license,
+        snapshot_year: meta.snapshot_year,
+        latest_fetched_at: meta.latest_fetched_at,
+        counts: meta.counts,
+      },
+      states: compactStates,
+      initial_offices: initialOffices,
+    },
+    null,
+    2,
+  )}\n`,
+  'utf8',
+);
+
 console.log(
   `[snapshot] Wrote ${states.length} states and ${picked.length} featured offices (${offices.length} total).`,
 );

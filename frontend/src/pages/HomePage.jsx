@@ -164,6 +164,9 @@ export default function HomePage() {
             Query all {counts.offices.toLocaleString('en-IN')} official MoRTH / Vahan offices across {counts.states} States
             and Union Territories, resolve legacy OD/OR and TS/TG codes, and parse Indian registration marks over keyless JSON.
           </p>
+          <p>
+            <Link to="/rto-code-list">RTO code list of India, state wise</Link>
+          </p>
           <div className="cta-row">
             <Link to="/playground" className="btn btn-primary">
               Open API Playground

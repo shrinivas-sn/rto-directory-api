@@ -5,6 +5,7 @@ import Footer from './components/Footer.jsx';
 import ErrorBoundary from './components/ErrorBoundary.jsx';
 import HomePage from './pages/HomePage.jsx';
 import DocsPage from './pages/DocsPage.jsx';
+import RtoCodeListPage from './pages/RtoCodeListPage.jsx';
 import PlaygroundPage from './pages/PlaygroundPage.jsx';
 import GuidesPage from './pages/GuidesPage.jsx';
 import StatusPage from './pages/StatusPage.jsx';
@@ -28,6 +29,7 @@ export function AppContent() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/docs" element={<DocsPage />} />
+            <Route path="/rto-code-list" element={<RtoCodeListPage />} />
             <Route path="/playground" element={<PlaygroundPage />} />
             <Route path="/guides" element={<GuidesPage />} />
             <Route path="/guides/:id" element={<GuidesPage />} />

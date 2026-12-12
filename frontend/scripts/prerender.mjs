@@ -51,6 +51,7 @@ try {
   const mainPages = [
     { route: '/', file: path.join(distDir, 'index.html'), includeWebApi: true },
     { route: '/docs', file: path.join(distDir, 'docs', 'index.html'), includeWebApi: true, breadcrumbLabel: 'API Documentation' },
+    { route: '/rto-code-list', file: path.join(distDir, 'rto-code-list', 'index.html'), breadcrumbLabel: 'RTO Code List' },
     { route: '/playground', file: path.join(distDir, 'playground', 'index.html'), breadcrumbLabel: 'API Playground' },
     { route: '/guides', file: path.join(distDir, 'guides', 'index.html'), breadcrumbLabel: 'Guides' },
     { route: '/status', file: path.join(distDir, 'status', 'index.html'), breadcrumbLabel: 'Status' },
